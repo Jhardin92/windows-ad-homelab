@@ -42,3 +42,4 @@ Windows Server 2022, Active Directory Domain Services, DNS, PowerShell, AWS EC2 
 | D1 | [Client pointed at the wrong DNS server](breakfix/d1-client-wrong-dns-server.md) | ✅ Fixed |
 | 00b | [Unplanned: DNS Server role missing on DC02](breakfix/00b-dc02-missing-dns-role.md) | ✅ Fixed |
 | D2 | [DC locator (SRV) records deleted](breakfix/d2-dc-srv-records-deleted.md) | ✅ Fixed |
+| D3 | [Broken secure channel (trust relationship failed)](breakfix/d3-broken-secure-channel.md) | ✅ Fixed |

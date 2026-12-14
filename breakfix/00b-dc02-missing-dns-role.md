@@ -55,3 +55,10 @@ Add-DnsServerForwarder -ComputerName DC02 -IPAddress 10.10.0.2
 
 ## Screenshot
 ![breakfix-00b-dc02-dns-installed](../screenshots/breakfix-00b-dc02-dns-installed.png)
+
+## Update (2026-12-13): hypothesis tested
+At the next startup, with DNS running on **both** DCs, `repadmin /replsummary` **still** showed one 8524 failure per direction, which cleared with a manual sync. So DC02's missing DNS role was **not** the cause of the startup 8524 errors.
+
+The more likely explanation: at boot, each DC tries to replicate as soon as AD starts, but its DNS server can't load AD-stored zones until AD is up. That leaves a short window where lookups fail. The failure stays in the summary until the next successful sync. It's harmless as long as it clears and doesn't come back.
+
+The missing DNS role was still a real problem, because it removed all DNS redundancy. It just wasn't this one.
