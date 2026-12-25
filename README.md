@@ -44,3 +44,4 @@ Windows Server 2022, Active Directory Domain Services, DNS, PowerShell, AWS EC2 
 | D2 | [DC locator (SRV) records deleted](breakfix/d2-dc-srv-records-deleted.md) | ✅ Fixed |
 | D3 | [Broken secure channel (trust relationship failed)](breakfix/d3-broken-secure-channel.md) | ✅ Fixed |
 | D4 | [Clock skew vs. Kerberos](breakfix/d4-clock-skew-kerberos.md) | ✅ Fixed |
+| G1 | [GPO linked to the wrong OU](breakfix/g1-gpo-wrong-ou.md) | ✅ Fixed |
