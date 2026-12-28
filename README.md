@@ -47,3 +47,4 @@ Windows Server 2022, Active Directory Domain Services, DNS, PowerShell, AWS EC2 
 | G1 | [GPO linked to the wrong OU](breakfix/g1-gpo-wrong-ou.md) | ✅ Fixed |
 | G2 | [Security filtering locks the computer out (MS16-072)](breakfix/g2-security-filtering-ms16-072.md) | ✅ Fixed |
 | G3 | [Block Inheritance hides a domain security policy](breakfix/g3-block-inheritance.md) | ✅ Fixed |
+| G4 | [Share permission tighter than NTFS](breakfix/g4-share-vs-ntfs.md) | ✅ Fixed |
