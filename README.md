@@ -49,3 +49,4 @@ Windows Server 2022, Active Directory Domain Services, DNS, PowerShell, AWS EC2 
 | G3 | [Block Inheritance hides a domain security policy](breakfix/g3-block-inheritance.md) | ✅ Fixed |
 | G4 | [Share permission tighter than NTFS](breakfix/g4-share-vs-ntfs.md) | ✅ Fixed |
 | G5 | [Group change does not take effect](breakfix/g5-group-change-token.md) | ✅ Fixed |
+| R1 | [Firewall blocks replication (error 1722)](breakfix/r1-firewall-blocks-replication.md) | ✅ Fixed |
