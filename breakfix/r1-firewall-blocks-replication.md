@@ -35,7 +35,7 @@ Get-ADUser r1test -Server DC01     # ObjectNotFound
 |---|---|---|
 | `repadmin /replicate DC01 DC02 "DC=corp,DC=jhlab,DC=internal"` | **DsReplicaSync() failed with status 1722 (0x6ba): The RPC server is unavailable** | DC01 can't open an RPC connection to DC02 |
 | `Test-NetConnection DC02 -Port 135` | **False** (TCP connect to 10.10.1.11:135 failed) | The RPC endpoint mapper is unreachable |
-| `Test-NetConnection DC02 -Port 5985` | **True** | DC02 is up and reachable, so this isn't a down server, routing or the AWS security group |
+| `Test-NetConnection DC02 -Port 5985` | **True** | DC02 is up and reachable, so this isn't a down server or a routing problem |
 | `Get-NetFirewallRule -Direction Inbound -Action Block -Enabled True` on DC02 | **LAB-BREAK RPC**, Profile Any, Block | The cause: a host firewall block rule |
 
 ## Root cause
