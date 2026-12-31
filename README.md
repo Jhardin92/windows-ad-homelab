@@ -51,3 +51,4 @@ Windows Server 2022, Active Directory Domain Services, DNS, PowerShell, AWS EC2 
 | G5 | [Group change does not take effect](breakfix/g5-group-change-token.md) | ✅ Fixed |
 | R1 | [Firewall blocks replication (error 1722)](breakfix/r1-firewall-blocks-replication.md) | ✅ Fixed |
 | R2 | [DC cannot resolve its replication partner (error 8524)](breakfix/r2-dc-cannot-resolve-partner.md) | ✅ Fixed |
+| R4 | [Accidental deletion: restore from the AD Recycle Bin](breakfix/r4-recycle-bin-restore.md) | ✅ Fixed |
